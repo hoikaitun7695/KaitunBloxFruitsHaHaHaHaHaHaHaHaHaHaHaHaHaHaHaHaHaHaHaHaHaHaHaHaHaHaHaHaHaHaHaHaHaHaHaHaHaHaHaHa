@@ -1,34 +1,3 @@
-Config = {
-    Team = "Pirates",
-    Configuration = {
-        HopWhenIdle = true,
-        AutoHop = true,
-        AutoHopDelay = 60 * 60,
-        FpsBoost = false,
-        blackscreen = true
-    },
-    Items = {
-
-        -- Melees 
-        AutoFullyMelees = true,
-
-        -- Swords 
-        Saber = true,
-        CursedDualKatana = false,
-
-        -- Guns 
-        SoulGuitar = false,
-
-        -- Upgrades 
-
-        RaceV2 = true
-
-    },
-    Settings = {
-        StayInSea2UntilHaveDarkFragments = false
-    }
-}
-
 function hoangtuveu()
     local J = {'Task1', 'Task2', "Currencies", 'Melees', 'LiveTime', 'DebugLine'}
     local W = {Instances = {}}
@@ -2673,5 +2642,6 @@ function hoangtuveu()
         if not J then Report(r) end
     end
 end
+
 
 hoangtuveu()
